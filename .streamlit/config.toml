@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F4F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172554"
+font = "sans serif"
+
+[server]
+headless = false
+enableCORS = true
+enableXsrfProtection = true
+maxUploadSize = 200
+port = 8501
+address = "localhost"
+
+[browser]
+serverAddress = "localhost"
